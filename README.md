@@ -1,16 +1,19 @@
-# React + Vite
+# 💼 Employee Registration System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive, and fully functional Employee Registration System built using **React** and **Vite**. This project demonstrates core React concepts with a premium user interface.
 
-Currently, two official plugins are available:
+## ✨ Features
+- **Register Employees:** Add new employees with their Name, Work Email, Department, and Designation.
+- **Live Directory:** View all registered employees in a beautifully styled, dynamic data table.
+- **Delete Records:** Easily remove any employee from the system with a single click.
+- **Auto-Clear Form:** The form automatically resets after a successful registration.
+- **Premium UI:** A clean, professional "Dark Theme" design with modern shadows, smooth gradients, and hover effects.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Technologies & Concepts
+- **Frontend:** React (Vite)
+- **Styling:** Custom CSS (Premium UI)
+- **React Concepts:** `useState`, Controlled Components, and Conditional Rendering.
+<img width="589" height="745" alt="image" src="https://github.com/user-attachments/assets/1930c5b6-3a8f-4e8c-9111-3a71a9379703" />
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+*Built with ❤️ as part of React Development Training.*
